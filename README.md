@@ -2,11 +2,11 @@
 
 Zoigram **1.2.1** restores the phone icon on **inZOI 0.12.1**. On 5 December 2026 Zoigram was opened from its icon on the in-game phone and the signed-in feed was inspected. The same run used a disposable local server to verify photo capture, draft preview and post publication. The Instagram-inspired feed has a new Zoigram wordmark and shows a localized message when the server is unreachable. The app now uses Bubbly's native frame dimensions below the phone's status bar. The previous 108% phone zoom has been removed. The composer, search and profile screens share the feed's updated styling. The opening animation respects reduced-motion preferences. See the [1.2.1 release notes](docs/RELEASE_1.2.1.md).
 
-The [1.2.1 client snapshot](release-snapshots/1.2.1/) contains the files from the tested player package. The build instructions below apply to the historical 1.0.0 source. The [1.2.0 release notes](docs/RELEASE_1.2.md) record the earlier signed-in photo test.
+The [1.2.1 client snapshot](release-snapshots/1.2.1/) contains the files from the tested player package. The clean [production server snapshot](release-snapshots/server-0.23.0-beta.5/) matches the deployed **0.23.0-beta.5** API (database schema 13): four stories per account per day, sortable owner tables, and preserved list position after closing a card. The top-level `server/` directory remains a historical authoring tree. The build instructions below apply to the historical 1.0.0 client source. The [1.2.0 release notes](docs/RELEASE_1.2.md) record the earlier signed-in photo test.
 
 ## Historical 1.0.0 source and build instructions
 
-Client **1.0.0** is paired with server **0.22.0** and database schema **11**. Update the community server before distributing the client. Internal account identities, credentials, posts and conversations remain intact. Public IDs now follow each player's chosen display name.
+The historical client **1.0.0** was paired with server **0.22.0** and database schema **11**. Its instructions below describe that earlier release. Internal account identities, credentials, posts and conversations remain intact. Public IDs now follow each player's chosen display name.
 
 ## Changes in 1.0.0
 

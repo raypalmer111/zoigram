@@ -1,6 +1,6 @@
 # Zoigram 1.2.0 — tested client status
 
-The Zoigram **client** package is version 1.2.0 and is marked non-beta/non-experimental. The deployed companion **server** uses its own version, 0.23.0-beta.4 (database schema 13), and currently limits stories to four per account per day. These version numbers describe different components.
+The Zoigram **client** package was version 1.2.0 and was marked non-beta/non-experimental. At the time of this September release, the deployed companion **server** used its own version, 0.23.0-beta.4 (database schema 13), and limited stories to four per account per day. These version numbers describe different components. The server was later updated to 0.23.0-beta.5; see the [1.2.1 notes](RELEASE_1.2.1.md) for the current client release.
 
 ## In-game photo check (25 September 2026)
 

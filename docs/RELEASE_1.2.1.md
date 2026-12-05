@@ -20,4 +20,6 @@ Feed controls use localized accessibility labels and expose the active tab. Phot
 
 The [packaged client snapshot](../release-snapshots/1.2.1/) contains the player files under `InzoiSocial_YV6DPJ/`. The repository's historical 1.0.0 build instructions apply to the separate `InzoiSocial/` authoring tree.
 
+The companion server on the VPS is **0.23.0-beta.5** (database schema 13). Its clean [source snapshot](../release-snapshots/server-0.23.0-beta.5/) matches the running API. The owner panel supports sortable tables and keeps the list position after closing a card; accounts can publish up to four stories per day. Server changes are versioned separately from this client package.
+
 The SHA-256 of `Zoigram-1.2.1-inZOI-0.12.1.zip` is `C9A6FEF7729285CE68ED6A76EB04CB664DDB17B508859B370CB48AC721EC85B0`.
