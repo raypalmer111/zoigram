@@ -1,0 +1,26 @@
+{
+  "settings": {
+    "auto_require": false
+  },
+  "bindings": {
+    "B1": [
+      {
+        "type": "Zoi",
+        "key": "*",
+        "script": "B1.PhoneIntegration"
+      }
+    ],
+    "B2": [
+      {
+        "type": "Component",
+        "key": "Modifier",
+        "script": "B2.CreatorPower"
+      },
+      {
+        "type": "Component",
+        "key": "Buff",
+        "script": "B2.MoodPower"
+      }
+    ]
+  }
+}

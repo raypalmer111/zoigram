@@ -1,0 +1,17 @@
+/* Overlay is a sibling of the scrollable phone content, never part of its flow. */
+#menus{position:absolute;left:0;top:0;right:0;bottom:0;z-index:40;pointer-events:none}
+.phone-menu-layer{position:absolute;left:0;top:0;right:0;bottom:0;pointer-events:auto;color:#302634}
+.phone-menu-backdrop{position:absolute;left:0;top:0;width:100%;height:100%;border:0;border-radius:0;background:rgba(30,23,39,.38);padding:0}
+.phone-menu-sheet{position:absolute;left:0;bottom:0;width:100%;box-sizing:border-box;overflow-y:auto;overflow-x:hidden;background:#fff;border-radius:20px 20px 0 0;padding:10px 14px 17px;scrollbar-width:none}
+.phone-menu-sheet::-webkit-scrollbar{display:none;width:0;height:0}
+.phone-menu-sheet button{font-family:inherit;cursor:pointer}.phone-menu-sheet button:disabled{cursor:default;opacity:.45}.phone-menu-backdrop:disabled{cursor:default}
+.phone-menu-handle{position:relative;left:50%;display:block;width:34px;height:4px;border-radius:3px;background:#ddd4e6;margin:0 0 15px -17px}
+.phone-menu-heading{padding:0 5px 12px}.phone-menu-title{display:block;margin:0;color:#302634;font-size:15px;font-weight:700;line-height:22px;text-align:center;word-break:break-word}
+.phone-menu-identity{display:flex;align-items:center;margin-top:13px;padding:3px 0}.phone-menu-avatar{width:34px;height:34px;flex:none;margin-right:10px}.phone-menu-person{display:flex;flex-direction:column;align-items:stretch;flex:1;min-width:0}.phone-menu-name{display:flex;align-items:center;color:#4b3b58;font-size:12px;font-weight:700;line-height:18px;word-break:break-word}.phone-menu-name .creator-badge{flex:none;width:15px;height:15px;margin-left:4px}.phone-menu-username{display:block;width:100%;color:#9a899f;font-size:10px;line-height:15px;word-break:break-word}
+.phone-menu-description{margin:10px 0 0;color:#85758e;font-size:11px;line-height:17px;white-space:pre-wrap;word-break:break-word}
+.phone-menu-group{border:1px solid #eee5f4;border-radius:12px;overflow:hidden;background:#fcfaff}.phone-menu-danger-group{margin-top:10px;background:#fffafb;border-color:#f4e4eb}
+.phone-menu-item{display:flex;align-items:center;min-height:45px;width:100%;padding:11px 12px;background:transparent;text-align:left;border:0;color:#55435f}.phone-menu-item+.phone-menu-item{border-top:1px solid #eee5f4}
+.phone-menu-icon{display:flex;align-items:center;justify-content:center;flex:none;width:20px;height:22px;margin-right:11px;color:#9470b0}.phone-menu-icon svg{width:19px;height:19px}
+.phone-menu-label{display:block;flex:1;min-width:0;font-size:12px;font-weight:400;line-height:19px;white-space:normal;word-break:break-word}
+.phone-menu-danger,.phone-menu-danger .phone-menu-icon{color:#cb3c68}.phone-menu-danger-group .phone-menu-item+.phone-menu-item{border-color:#f4e4eb}
+.phone-menu-cancel{display:block;min-height:42px;width:100%;margin-top:12px;padding:11px 12px;border-radius:11px;border:0;background:#f4effa;color:#7a45ae;font-size:12px;font-weight:700;line-height:20px;text-align:center}

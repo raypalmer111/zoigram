@@ -1,0 +1,14 @@
+{
+  "apps": [
+    {
+      "name": "OnlineBridge",
+      "default": true,
+      "enabled": true
+    },
+    {
+      "name": "HtmlPhoneProof",
+      "default": false,
+      "enabled": true
+    }
+  ]
+}
