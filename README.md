@@ -1,10 +1,8 @@
 # Zoigram — release status and source
 
-The latest tested **player client is 1.2.0** (25 September 2026). It is marked as a stable client build, with beta and experimental flags off. The companion server is versioned separately and currently runs **0.23.0-beta.4** (database schema 13; four stories per day). A server beta version does not make the 1.2.0 client package a beta.
+Zoigram **1.2.1** restores the phone icon on **inZOI 0.12.1**. On 5 December 2026 Zoigram was opened from its icon on the in-game phone and the signed-in feed was inspected. The same run used a disposable local server to verify photo capture, draft preview and post publication. The Instagram-inspired feed has a new Zoigram wordmark and shows a localized message when the server is unreachable. The app now uses Bubbly's native frame dimensions below the phone's status bar. The previous 108% phone zoom has been removed. The composer, search and profile screens share the feed's updated styling. The opening animation respects reduced-motion preferences. See the [1.2.1 release notes](docs/RELEASE_1.2.1.md).
 
-In an inZOI smoke test, the installed 1.2.0 client opened the phone and feed, scrolled posts, captured a Photo Mode image, and restored its photo preview from a local draft after restarting the game. The owner published the temporary photo post, received a successful server response, and immediately deleted it to keep the public feed clear. The deleted post can no longer be inspected visually; this test does **not** establish that every player's reported upload issue is fixed. See the [1.2.0 test and release notes](docs/RELEASE_1.2.md).
-
-The player ZIP was prepared for [Zoigram on Nexus Mods](https://www.nexusmods.com/inzoi/mods/1474); this repository does not host that ZIP or confirm that version 1.2.0 has been uploaded to Nexus. **The source currently checked into this `main` branch is still the 1.0.0 snapshot.** Its build commands below produce that historical version, not the tested 1.2.0 package. Do not distribute a build from this checkout as 1.2.0.
+The [1.2.1 client snapshot](release-snapshots/1.2.1/) contains the files from the tested player package. The build instructions below apply to the historical 1.0.0 source. The [1.2.0 release notes](docs/RELEASE_1.2.md) record the earlier signed-in photo test.
 
 ## Historical 1.0.0 source and build instructions
 

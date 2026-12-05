@@ -1,0 +1,117 @@
+/* These OFL fonts are provided beside the local proof by its runtime copier.
+   Keep font_license/LICENSE_Pretendard.txt with the unmodified font assets. */
+@font-face{font-family:'ZoigramProofPretendard';src:url('assets/Pretendard-Regular.otf') format('opentype');font-weight:400;font-style:normal}
+@font-face{font-family:'ZoigramProofPretendard';src:url('assets/Pretendard-Bold.otf') format('opentype');font-weight:700;font-style:normal}
+/* Simplified Chinese faces provided by inZOI's shared Cohtml font catalog. */
+@font-face{font-family:'ZoigramChineseFallback';src:url('coui://inzoi/mod/font/NotoSansCJKsc-Regular.otf') format('opentype');font-weight:400;font-style:normal}
+@font-face{font-family:'ZoigramChineseFallback';src:url('coui://inzoi/mod/font/NotoSansCJKsc-Bold.otf') format('opentype');font-weight:700;font-style:normal}
+/* Geometry and icons follow preview/community/refinement.css.
+   The native phone owns the shell and system status bar; this page fills its body. */
+:root{font-family:Inter,"Segoe UI",Arial,sans-serif;color:#20212b;font-synthesis:none;--purple:#8641f5;--muted:#7a7d8b;--line:#ededf2;--gold:#dda92f}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}button{font:inherit;border:0;background:none;color:inherit;cursor:pointer;padding:0}button:focus-visible{outline:2px solid var(--purple);outline-offset:-2px}button>span[data-icon]{display:flex;align-items:center;justify-content:center;flex:none}svg{height:23px;width:23px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;display:block;flex:none}img{display:block}#app{width:100%;height:100%;overflow:hidden;background:#fff;display:flex;flex-direction:column;border-radius:14px}header{height:51px;min-height:51px;display:flex;align-items:center;padding:0 12px;position:relative;flex-shrink:0}header>.icon{width:32px;margin-right:auto}header strong{position:absolute;left:78px;right:78px;text-align:center;font-size:20px;letter-spacing:-.55px;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none}header strong.brand{font-size:25px;letter-spacing:-1.2px;color:var(--purple)}.icon{padding:8px;min-width:32px;min-height:38px;display:flex;align-items:center;justify-content:center}#header-actions{display:flex;align-items:center}#header-actions .icon{width:38px}#header-actions svg{width:21px;height:21px}
+#content{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;outline:none}#content::-webkit-scrollbar,.stories::-webkit-scrollbar{display:none;width:0;height:0}.stories{display:flex;padding:10px 15px 13px;min-height:103px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;align-items:flex-start}.story-pick{display:flex;flex-direction:column;align-items:center;flex:0 0 67px;width:67px;font-size:11px;line-height:14px;margin-right:19px}.story-pick:last-child{margin-right:0}.story-pick>span:last-child{margin-top:7px}.story-ring{width:64px;height:64px;display:block;position:relative;flex:0 0 64px;line-height:0;border-radius:50%;background:linear-gradient(145deg,#a754fb 20%,#963cff 42%,#f1b045 95%)}.story-ring.mine{background:#d6d3cd}.story-ring.creator-ring{background:#dda92f}.story-ring:before{content:"";position:absolute;left:2px;right:2px;top:2px;bottom:2px;background:#fff;border-radius:50%;pointer-events:none}.avatar{width:48px;height:48px;border-radius:50%;background:#efe9f6;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:none;position:relative}.story-ring>.avatar{position:absolute;left:4px;top:4px;width:56px;height:56px;line-height:1;margin:0;border:0;outline:0;padding:0}.avatar img{width:100%;height:100%;object-fit:cover}.fixture-avatar img{position:absolute;left:50%;top:50%;width:180%;height:180%;max-width:none;transform:translate(-50%,-32%)}.fixture-avatar.mina img{width:240%;height:240%;transform:translate(-55%,-33%)}.fixture-avatar.luna img{transform:translate(-45%,-33%)}.story-plus{position:absolute;bottom:0;right:-3px;width:23px;height:23px;background:var(--purple);color:#fff;border:2px solid #fff;border-radius:50%;font-size:17px;line-height:19px;text-align:center;z-index:1}.more-story{color:var(--purple)}.avatar.small-avatar{width:30px;height:30px}.avatar.creator{outline:1.5px solid var(--gold);outline-offset:2px}.tabs{height:37px;display:flex;border-bottom:1px solid var(--line);padding:0 15px}.tabs button{flex:1;padding:8px 3px 10px;font-size:12px;font-weight:600;color:var(--muted);border-bottom:2px solid transparent}.tabs button.active{border-color:var(--purple);color:#262632}
+.post{border-bottom:1px solid #efeff3}.post-head{display:flex;align-items:center;padding:11px 15px;min-height:53px}.post-head>.avatar{margin-right:10px}.byline{flex:1;min-width:0}.byline button{text-align:left;display:block;font-size:12px;font-weight:650;line-height:15px}.byline .place{font-size:10px;font-weight:400;margin-top:3px;color:#777b88;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.post-head>.icon{margin:-4px -8px -4px 6px}.post-head>.icon svg{height:21px;width:21px}.post-photo{width:100%;aspect-ratio:1.21;object-fit:cover;object-position:50% 48%;background:#f1eef5}.post-actions{display:flex;align-items:center;padding:5px 11px 2px;min-height:40px}.post-actions button{display:flex;align-items:center;padding:7px 3px;font-size:10px;margin-right:6px}.post-actions .count,.post-actions button>span+span{margin-left:5px}.post-actions .save{margin-left:auto;margin-right:0}.post-actions svg{height:21px;width:21px}.post-actions .liked{color:#ed358d}.post-actions .liked svg{fill:#ed358d}.post-actions .saved{color:var(--purple)}.post-actions .saved svg{fill:#8641f51f}.post-caption{padding:1px 15px 4px;font-size:11px;line-height:1.5;word-break:break-word}.post-caption .tag{color:var(--purple);font-size:inherit}.post-time{padding:0 15px 13px;font-size:9px;color:#92929c;line-height:13px}.creator-badge{display:inline-block;width:17px;height:17px;vertical-align:-4px;margin-left:3px}.end-note{text-align:center;font-size:10px;color:#92929c;margin:24px 12px}
+nav{height:61px;min-height:61px;padding:6px 4px 7px;border-top:1px solid var(--line);display:flex;flex-shrink:0;background:#fff}nav button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:9px;color:#60616b;line-height:12px}nav button>span+span{margin-top:3px}nav svg{width:22px;height:22px}nav button.active{color:#8844f5}nav button.active svg{fill:#8844f515}nav button.create{color:#ed358d}nav button.create svg{width:28px;height:28px}#proof-status{padding:6px 14px;background:#f3edff;color:#6845a4;font-size:10px;line-height:14px;flex-shrink:0}#proof-status[hidden]{display:none}
+@media(max-width:330px){header{padding-left:8px;padding-right:8px}header strong{left:46px;right:76px}.stories{padding-left:12px;padding-right:12px}.story-pick{margin-right:15px}.post-head{padding-left:12px;padding-right:12px}.post-caption{padding-left:12px;padding-right:12px}}
+/* Cohtml does not load desktop browser fonts automatically. Explicit local
+   faces match the supported @font-face pattern in the shipped Sample_UIMod. */
+html,body,button,input,textarea,select,#app,#app *{font-family:'ZoigramProofPretendard','ZoigramChineseFallback';font-style:normal}
+html,body,button{font-weight:400}
+b,strong{font-weight:700}
+header{display:block;position:relative}
+header>#back{position:absolute;left:12px;top:6px;width:32px;height:38px;margin:0}
+header strong{top:0;height:51px;line-height:51px;margin:0;font-weight:600}
+#header-actions{position:absolute;right:12px;top:6px;width:76px;height:38px;display:flex}
+.byline button{font-weight:600}.byline .place{font-weight:400}
+.byline button[data-proof$="profile"]{display:flex;flex-direction:row;align-items:center}
+.creator-badge{flex:none;vertical-align:middle}
+.post-caption{margin:0;font-weight:400;line-height:16px}
+.post-caption b{font-size:11px;font-weight:700}
+.post-caption .tag{font-size:11px;font-weight:400;color:#8641f5;cursor:pointer}
+/* Cohtml does not support object-fit. Background cover preserves the source
+   proportions and crops overflow instead of stretching the image to the box. */
+.post-photo{display:block;height:278px;min-height:0;max-height:none;flex-shrink:0;background-size:cover;background-position:50% 48%;background-repeat:no-repeat}
+.post-actions{position:relative;padding-right:45px}
+.post-actions .save{position:absolute;right:11px;top:5px;margin:0}
+.story-plus{background:#8641f5;color:#fff}
+.tabs{border-bottom:1px solid #ededf2}.tabs button.active{border-bottom-color:#8641f5}
+nav{border-top:1px solid #ededf2}
+@media(max-width:330px){header>#back{left:8px}#header-actions{right:8px}}
+
+.story-pick>span:last-child{max-width:100%;text-align:center}
+.story-pick[data-action="story"]>span:last-child,
+.byline button[data-action="profile"]>span:first-child{
+  min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis
+}
+.byline button[data-action="profile"]{max-width:100%}
+.byline .place{display:block;color:#656676}
+.tabs{height:42px}
+.tabs button{color:#676675}
+header>#back{width:44px;height:44px;top:3px;left:4px}
+#header-actions{width:88px;height:44px;top:3px;right:4px}
+#header-actions .icon{width:44px;min-height:44px}
+header strong{left:92px;right:92px}
+header[data-header-actions="0"] strong,header[data-header-actions="1"] strong{left:52px;right:52px}
+.post-actions{min-height:46px;padding:1px 49px 1px 5px}
+.post-actions button{min-width:44px;min-height:44px;justify-content:center;margin-right:2px;font-size:11px}
+.post-actions .save{right:5px;top:1px}
+.post-caption,.post-caption b,.post-caption .tag{font-size:12px;line-height:18px}
+.post-time{font-size:10px;line-height:15px;color:#686977}
+nav button{font-size:10px;line-height:14px}
+#proof-status{padding:8px 14px;font-size:12px;line-height:17px;word-break:break-word}
+#proof-status[data-error="true"]{background:#fff0f0;color:#a33343}
+
+/* Feed header keeps the existing back action beside the wordmark. */
+header strong.brand {left:52px;right:100px;text-align:left;color:#151515;font-size:27px}
+header strong.wordmark {background:transparent url('assets/zoigram-wordmark.png') left center / auto 33px no-repeat;color:transparent}
+#header-actions svg {width:24px;height:24px}
+.stories {padding-top:7px;padding-bottom:7px;min-height:94px}
+.tabs {height:37px;padding:0 12px}
+.tabs button {flex:0 1 auto;padding:7px 9px;margin-right:10px;font-size:13px;font-weight:700}
+.tabs button.active {border-bottom-color:#181818}
+.byline button {font-size:14px;line-height:18px}
+.byline .place {font-size:11px;line-height:14px;margin-top:1px}
+.post-head .small-avatar {width:35px;height:35px}
+.post-actions svg {height:25px;width:25px}
+.post-actions button {font-size:12px;font-weight:700}
+.post-actions .saved {color:#151515}
+.post-actions .saved svg {fill:#151515}
+.post-caption,.post-caption b,.post-caption .tag {font-size:13px;line-height:19px}
+nav {height:52px;min-height:52px;padding:2px 6px}
+nav button,nav button.active,nav button.create {color:#181818}
+nav button>span+span {display:none}
+nav svg,nav button.create svg {width:26px;height:26px;stroke-width:1.9}
+nav button.active svg {stroke-width:2.6;fill:none}
+nav button.active [data-icon="home"] svg {fill:#181818}
+.feed-empty {display:flex;flex-direction:column;align-items:center;padding:32px 18px;text-align:center}
+.feed-empty>[data-icon] {padding:12px;border:1.5px solid #222;border-radius:50%;margin-bottom:13px}
+.feed-empty svg {width:25px;height:25px}
+.feed-empty strong {font-size:16px;line-height:22px}
+.feed-empty-action {min-height:44px;font-size:14px;font-weight:700;color:#315cc7}
+
+.story-ring.mine {background-color:transparent}
+
+/* The game draws its status bar above this measured menu rectangle. Keep
+   the join flush and clip the scrolling surface at the curved lower rim. */
+#app {
+  border-radius:0 0 5% 5% / 0 0 2.4% 2.4%;
+  overflow:hidden;
+}
+#navigation {
+  height:59px;
+  min-height:59px;
+  padding:2px 6px 9px;
+}
+
+@keyframes zoigram-first-open {
+  from {opacity:.25;transform:translateY(7px)}
+  to {opacity:1;transform:translateY(0)}
+}
+#app[data-first-open="true"] header,
+#app[data-first-open="true"] #content {
+  animation:zoigram-first-open 700ms ease-out;
+}
+@media (prefers-reduced-motion:reduce) {
+  #app[data-first-open="true"] header,
+  #app[data-first-open="true"] #content {animation:none}
+}
