@@ -1,0 +1,17 @@
+{
+  "FileVersion": 3,
+  "Version": 33,
+  "VersionName": "1.2.3",
+  "FriendlyName": "Zoigram",
+  "Description": "Zoigram: unified HTML phone, real-player photos, stories, profiles and messages.",
+  "Category": "UGC",
+  "CreatedBy": "Zoigram",
+  "CreatedByURL": "",
+  "DocsURL": "",
+  "MarketplaceURL": "",
+  "SupportURL": "",
+  "CanContainContent": false,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": false,
+  "Installed": false
+}

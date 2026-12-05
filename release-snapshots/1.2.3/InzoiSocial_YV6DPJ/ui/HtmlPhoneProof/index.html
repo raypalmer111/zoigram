@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Zoigram</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="live-routes.css">
+  <link rel="stylesheet" href="live-social.css">
+  <link rel="stylesheet" href="live-library.css">
+  <link rel="stylesheet" href="live-extra.css">
+  <link rel="stylesheet" href="live-menus.css">
+  <style>
+    #app{display:none;position:absolute;left:0;top:0;width:0;height:0;pointer-events:none}
+    #app[aria-busy="true"] button{opacity:.65;cursor:default}
+    .byline button[data-action="profile"]{display:flex;align-items:center}
+    .post-photo{cursor:pointer;padding:0;border:0}
+    .avatar{background-size:cover;background-position:center;background-repeat:no-repeat;font-size:18px;color:#8641f5}
+    .avatar.small-avatar{font-size:12px}.avatar.creator{border:1.5px solid #dda92f;outline:none}
+    .story-ring>.avatar.creator{border:0}
+    /* Pre-filtered alpha edges avoid the jagged gradient/rounding path in the
+       game's older Cohtml renderer. Even-width slots keep circles on pixels. */
+    .story-pick{width:68px;flex-basis:68px;margin-right:18px}
+    .story-ring{border-radius:0;background:transparent url('assets/story-ring.png') center/64px 64px no-repeat}
+    .story-ring.mine{background-image:url('assets/story-ring-own.png')}
+    .story-ring.creator-ring{background-color:transparent;background-image:url('assets/story-ring-creator.png')}
+    .story-ring:before{display:none}
+    .story-ring>.avatar{border-radius:0;overflow:visible;mask-image:url('assets/avatar-mask.png');mask-size:100% 100%;mask-repeat:no-repeat;image-rendering:auto}
+    .story-plus{width:24px;height:24px;border:0;border-radius:0;background:transparent url('assets/story-add.png') center/24px 24px no-repeat;font-size:0;color:transparent;z-index:2}
+    .live-count{position:absolute;right:0;top:1px;padding:1px 3px;font-size:8px;line-height:10px;border-radius:6px;background:#ed358d;color:#fff}
+    #header-actions .icon{position:relative}.live-empty{padding:42px 22px;color:#676675;text-align:center;font-size:13px;line-height:19px}
+    .live-more{display:block;width:calc(100% - 30px);margin:16px 15px;padding:12px;border-radius:9px;background:#f7f4fb;color:#8641f5;font-size:12px}
+    .live-photo-pending{color:#62596c;font-size:12px;line-height:18px;display:flex;align-items:center;justify-content:center}
+    .live-verified{display:inline-block;margin-left:4px;color:#478ce0;font-size:13px}
+    .live-stories-mark{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:32px;background:#f5effd;color:#8641f5;flex:none}
+    .live-announcement{margin:12px 15px;padding:13px 14px;background:#f8f4fd;border:1px solid #eee6f6;border-radius:12px}
+    .live-announcement-head{display:flex;align-items:center}.live-announcement-head strong{font-size:12px;line-height:18px;flex:1;min-width:0;word-break:break-word}.live-announcement-head .icon{margin:-7px -8px -7px 5px}.live-announcement-head svg{width:17px;height:17px}
+    .live-announcement p{font-size:11px;line-height:17px;color:#81768c;margin:7px 0;max-height:51px;overflow:hidden;white-space:pre-wrap;word-break:break-word}.live-announcement-open{font-size:11px;font-weight:700;color:#8641f5;padding:5px 0}
+  </style>
+</head>
+<body>
+  <main id="app" aria-label="Zoigram" aria-hidden="true">
+    <header>
+      <button id="back" class="icon" aria-label="Back" data-action="back"></button>
+      <strong id="title" class="brand">Zoigram</strong>
+      <div id="header-actions"></div>
+    </header>
+    <div id="proof-status" role="status" hidden></div>
+    <section id="content" aria-label="Feed" tabindex="-1"></section>
+    <nav id="navigation" aria-label="Main navigation"></nav>
+    <div id="menus"></div>
+  </main>
+  <script src="coui://inzoi/cohtml.js"></script>
+  <script src="coui://inzoi/mod/inzoi-sdk.js"></script>
+  <script src="live-routes.js"></script>
+  <script src="live-social.js"></script>
+  <script src="live-library.js"></script>
+  <script src="live-extra.js"></script>
+  <script src="live-menus.js"></script>
+  <script src="live-feed.js"></script>
+</body>
+</html>
